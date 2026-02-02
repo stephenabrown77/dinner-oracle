@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dinner-oracle/static/css/main.151577c8.css",
+    "main.js": "/dinner-oracle/static/js/main.16be2154.js",
+    "index.html": "/dinner-oracle/index.html",
+    "main.151577c8.css.map": "/dinner-oracle/static/css/main.151577c8.css.map",
+    "main.16be2154.js.map": "/dinner-oracle/static/js/main.16be2154.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.151577c8.css",
+    "static/js/main.16be2154.js"
+  ]
+}
